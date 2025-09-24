@@ -1,0 +1,41 @@
+name: cyberfood
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  font_awesome_flutter: ^10.7.0
+  convex_bottom_bar: ^3.2.0
+  cupertino_icons: ^1.0.2
+  flutter_svg: ^2.0.6
+  form_field_validator: ^1.1.0
+  http: ^1.2.2
+
+  permission_handler: ^11.3.1
+  fluttertoast: ^8.2.8
+  awesome_dialog: ^3.2.1
+  geolocator: ^12.0.0
+  geolocator_android: 4.5.5
+  camerawesome: ^2.1.0
+  path_provider: ^2.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/Illustrations/
+    - assets/icons/
